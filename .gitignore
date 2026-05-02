@@ -1,0 +1,11 @@
+# Maven build output
+/target/
+
+# IntelliJ / VS Code config files
+/.idea/
+*.iml
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db

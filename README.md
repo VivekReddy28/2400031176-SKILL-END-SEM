@@ -23,8 +23,10 @@ This is a Spring Boot application for managing Booking entities using JPA.
 ## How to Run
 
 1. Ensure Java 17 and Maven are installed.
-2. Run `mvn spring-boot:run` in the project root.
-3. The app will start on port 8080.
+2. Run the HQL demo with:
+   - `mvn spring-boot:run -Dspring-boot.run.main-class=com.klef.fsad.exam.ClientDemo`
+3. To start the web API, run `mvn spring-boot:run`.
+4. The app will start on port 8080.
 
 ## API Endpoints
 
